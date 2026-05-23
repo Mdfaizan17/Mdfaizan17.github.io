@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Faizan Ahmed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f9fafb;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+
+    a { color: #1F5C99; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── LAYOUT ── */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: #1F5C99;
+      color: white;
+      padding: 3.5rem 1.5rem 3rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+      margin-bottom: 1.5rem;
+    }
+
+    .header-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .header-links a {
+      background: rgba(255,255,255,0.15);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 0.4rem 1rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    .header-links a:hover {
+      background: rgba(255,255,255,0.25);
+      text-decoration: none;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 3rem 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1F5C99;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ── ABOUT ── */
+    .about p {
+      color: #444;
+      font-size: 0.97rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .stats {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 1.25rem;
+    }
+
+    .stat {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 0.75rem 1.25rem;
+      text-align: center;
+      flex: 1;
+      min-width: 100px;
+    }
+
+    .stat .num {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #1F5C99;
+    }
+
+    .stat .lbl {
+      font-size: 0.72rem;
+      color: #888;
+      margin-top: 0.1rem;
+    }
+
+    /* ── SKILLS ── */
+    .skill-row {
+      margin-bottom: 0.6rem;
+      font-size: 0.92rem;
+      color: #444;
+    }
+
+    .skill-row strong {
+      color: #1a1a2e;
+    }
+
+    /* ── PROJECTS ── */
+    .project {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-left: 4px solid #1F5C99;
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .project h3 {
+      font-size: 0.97rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      color: #1a1a2e;
+    }
+
+    .project p {
+      font-size: 0.87rem;
+      color: #555;
+      margin-bottom: 0.75rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .tag {
+      background: #EBF3FB;
+      color: #1F5C99;
+      font-size: 0.74rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 50px;
+      border: 1px solid #D0E2F3;
+    }
+
+    /* ── EXPERIENCE ── */
+    .job {
+      margin-bottom: 1.25rem;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .job h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #1a1a2e;
+    }
+
+    .job .date {
+      font-size: 0.78rem;
+      color: #999;
+      white-space: nowrap;
+    }
+
+    .job .org {
+      font-size: 0.85rem;
+      color: #1F5C99;
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+    }
+
+    .job p {
+      font-size: 0.87rem;
+      color: #555;
+    }
+
+    /* ── PUBLICATIONS ── */
+    .pub {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-left: 4px solid #2D7DD2;
+      border-radius: 8px;
+      padding: 1.1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .pub h3 {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #1a1a2e;
+      margin-bottom: 0.3rem;
+    }
+
+    .pub p {
+      font-size: 0.8rem;
+      color: #777;
+    }
+
+    /* ── CONTACT ── */
+    .contact-section {
+      text-align: center;
+      padding: 3rem 0 2rem;
+    }
+
+    .contact-section p {
+      color: #555;
+      margin-bottom: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .contact-links a {
+      padding: 0.6rem 1.25rem;
+      border-radius: 7px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: white;
+      transition: opacity 0.2s;
+    }
+
+    .contact-links a:hover { opacity: 0.85; text-decoration: none; }
+    .contact-links .email   { background: #1F5C99; }
+    .contact-links .linkedin { background: #0A66C2; }
+    .contact-links .github  { background: #24292e; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.78rem;
+      color: #bbb;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 500px) {
+      header h1 { font-size: 1.7rem; }
+      .stats { gap: 0.6rem; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Mohammed Faizan Ahmed</h1>
+    <p>Software Developer · AI & Cybersecurity · Final Year CSE Student</p>
+    <div class="header-links">
+      <a href="mailto:mdfaizanffa@gmail.com">✉ Email</a>
+      <a href="https://github.com/Mdfaizan17" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/md-faizan-ahmed-4a58a9309" target="_blank">LinkedIn</a>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- ABOUT -->
+    <section class="about">
+      <h2>About Me</h2>
+      <p>I'm a final-year CSE student at <strong>Lords Institute of Engineering & Technology, Hyderabad</strong> with a CGPA of <strong>8.8/10</strong>.</p>
+      <p>I enjoy building AI-powered tools, cybersecurity applications, and web projects. I've presented research at an international conference and won 2 hackathons.</p>
+      <div class="stats">
+        <div class="stat"><div class="num">8.8</div><div class="lbl">CGPA</div></div>
+        <div class="stat"><div class="num">2×</div><div class="lbl">Hackathon Winner</div></div>
+        <div class="stat"><div class="num">2</div><div class="lbl">Research Papers</div></div>
+        <div class="stat"><div class="num">20+</div><div class="lbl">Google Badges</div></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+      <h2>Skills</h2>
+      <div class="skill-row"><strong>Languages:</strong> Python, JavaScript, Java, C#</div>
+      <div class="skill-row"><strong>Web:</strong> HTML5, CSS3, Responsive Design</div>
+      <div class="skill-row"><strong>AI / ML:</strong> Machine Learning Basics, Multi-Agent Systems, LLM Agents</div>
+      <div class="skill-row"><strong>Cybersecurity:</strong> Malware Detection, Threat Analysis, Network Security</div>
+      <div class="skill-row"><strong>Tools:</strong> Git, GitHub, VS Code, Google Colab, Android Studio</div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Multi-Agent AQI Monitoring & Health Advice System</h3>
+        <p>AI system that monitors real-time air quality and provides personalized health advice using multiple intelligent agents, ML, and IoT data to predict AQI trends.</p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Multi-Agent</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">IoT</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>AI-Agent Framework for Healthcare Admin Optimization</h3>
+        <p>Automates administrative workflows between clinical and health insurance systems using specialized LLM agents for symptom analysis, diagnostics, and claim decisions.</p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">LLM Agents</span>
+          <span class="tag">NLP</span>
+          <span class="tag">Healthcare AI</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>Malware Detection System</h3>
+        <p>Python + ML application that detects and analyzes malware threats with real-time behavioral monitoring to identify suspicious processes.</p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Cybersecurity</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>Encode-Decode Messaging Tool</h3>
+        <p>Python cryptography tool using the Caesar Cipher for secure message encoding and decoding via a simple command-line interface.</p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Cryptography</span>
+          <span class="tag">CLI</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section>
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="job-header">
+          <h3>Cybersecurity with AI Intern</h3>
+          <span class="date">6 Weeks · 2023–2024</span>
+        </div>
+        <div class="org">PanTech e-Learning</div>
+        <p>Learned ML basics applied to cybersecurity — supervised learning, classification, data preprocessing, and model evaluation using Python.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <h3>Developer · CodeFest 2024</h3>
+          <span class="date">2024</span>
+        </div>
+        <div class="org">48-Hour Hackathon · 🏆 Winner</div>
+        <p>Built and deployed a responsive web application within 48 hours and won the hackathon.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <h3>Developer · Ignite Hackathon</h3>
+          <span class="date">2023</span>
+        </div>
+        <div class="org">LIET · 🏆 Winner</div>
+        <p>Built mobile and desktop applications using Java and Python, winning the hackathon.</p>
+      </div>
+
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section>
+      <h2>Publications</h2>
+
+      <div class="pub">
+        <h3>Securing Patient Privacy with a Sturdy Multimodal Monitoring System that Detects Abnormal Behaviour in Hospital Wards</h3>
+        <p>15th International Conference on IRSD 2025 · I2OR India · Western Sydney University, Australia · Paper ID: IRSD2025/PRC/23</p>
+      </div>
+
+      <div class="pub">
+        <h3>Administrative Process Optimization Using Intelligent Digital Systems</h3>
+        <p>Published on ORCID Research Platform</p>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section">
+      <h2>Get In Touch</h2>
+      <p>Open to entry-level opportunities in software development, AI, or cybersecurity.</p>
+      <div class="contact-links">
+        <a href="mailto:mdfaizanffa@gmail.com" class="email">✉ Email Me</a>
+        <a href="https://www.linkedin.com/in/md-faizan-ahmed-4a58a9309" target="_blank" class="linkedin">LinkedIn</a>
+        <a href="https://github.com/Mdfaizan17" target="_blank" class="github">GitHub</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>© 2025 Mohammed Faizan Ahmed · Hosted on GitHub Pages</footer>
+
+</body>
+</html>
